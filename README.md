@@ -61,6 +61,14 @@ Here are the open-source tools and applications I build and maintain (synced aut
       High-precision Markdown-to-PDF engine built in Python and powered by Typst, producing editorial-quality documents with clean themes.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/gasiso/Mega-Quant">🚀 Mega-Quant</a></b><br>
+      <sub><code>Python</code></sub><br><br>
+      Quantitative Python system for Mega-Sena randomness auditing, empirical Brazilian parimutuel crowding econometrics (Caixa 2009-2026), and combinatorial portfolio optimization.
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ---
