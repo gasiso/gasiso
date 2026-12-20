@@ -28,7 +28,7 @@ Here are the open-source tools and applications I build and maintain (synced aut
   <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/gasiso/FunnelCraft">🔀 FunnelCraft Studio</a></b><br>
-      <sub><code>JavaScript</code> &nbsp; <a href="https://gasiso.github.io/FunnelCraft/"><code>🌐 Live Demo</code></a></sub><br><br>
+      <sub><code>JavaScript</code> &nbsp; <code>★ 1</code> &nbsp; <a href="https://gasiso.github.io/FunnelCraft/"><code>🌐 Live Demo</code></a></sub><br><br>
       Visual marketing funnel architect with optional DAG financial simulator, topological auto-layout, 13 templates, and 7 export formats — 100% browser-based.
     </td>
     <td width="50%" valign="top">
@@ -90,7 +90,7 @@ While I'm always open to exploring whatever is needed to solve a problem, these 
 <p align="center">
   <i>"Automate the boring, live the interesting."</i>
   <br>
-  <sub>Auto-updated daily via GitHub Actions • Updated 2026-12-19</sub>
+  <sub>Auto-updated daily via GitHub Actions • Updated 2026-12-20</sub>
 </p>
 
 <div align="center">
