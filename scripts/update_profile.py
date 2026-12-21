@@ -19,6 +19,7 @@ README_PATH = ROOT / "README.md"
 ASSETS_DIR = ROOT / "assets"
 
 FEATURED_ORDER = [
+    "Mega-Quant",
     "FunnelCraft",
     "chronos",
     "CoffeeAwake",
@@ -28,6 +29,14 @@ FEATURED_ORDER = [
 ]
 
 PROJECT_METADATA: dict[str, dict[str, str]] = {
+    "Mega-Quant": {
+        "emoji": "🎲",
+        "title": "Mega Quant",
+        "description": (
+            "Quantitative Python system for Mega-Sena randomness auditing, empirical Brazilian "
+            "parimutuel crowding econometrics (Caixa 2009–2026), and combinatorial portfolio optimization."
+        ),
+    },
     "FunnelCraft": {
         "emoji": "🔀",
         "title": "FunnelCraft Studio",
