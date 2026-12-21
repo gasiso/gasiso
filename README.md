@@ -27,45 +27,45 @@ Here are the open-source tools and applications I build and maintain (synced aut
 <table>
   <tr>
     <td width="50%" valign="top">
+      <b><a href="https://github.com/gasiso/Mega-Quant">🎲 Mega Quant</a></b><br>
+      <sub><code>Python</code></sub><br><br>
+      Quantitative Python system for Mega-Sena randomness auditing, empirical Brazilian parimutuel crowding econometrics (Caixa 2009–2026), and combinatorial portfolio optimization.
+    </td>
+    <td width="50%" valign="top">
       <b><a href="https://github.com/gasiso/FunnelCraft">🔀 FunnelCraft Studio</a></b><br>
       <sub><code>JavaScript</code> &nbsp; <code>★ 1</code> &nbsp; <a href="https://gasiso.github.io/FunnelCraft/"><code>🌐 Live Demo</code></a></sub><br><br>
       Visual marketing funnel architect with optional DAG financial simulator, topological auto-layout, 13 templates, and 7 export formats — 100% browser-based.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/gasiso/chronos">⏱️ Chronos</a></b><br>
       <sub><code>TypeScript</code></sub><br><br>
       Modern desktop time-management suite built with React, TypeScript, Vite, and Electron. Includes timers, world clocks, alarms, counters, and usage stats.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/gasiso/CoffeeAwake">☕ CoffeeAwake</a></b><br>
       <sub><code>C#</code></sub><br><br>
       Ultra-lightweight native C# tray utility that keeps Windows awake cleanly via <code>SetThreadExecutionState</code> — no admin rights or fake keystrokes.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/gasiso/WinUpdateCLI">🔄 WinUpdateCLI</a></b><br>
       <sub><code>PowerShell</code></sub><br><br>
       Robust PowerShell CLI for Windows Update powered by the native COM API, supporting interactive menus and silent unattended installs.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/gasiso/AIO-Runtime-Installer">📦 AIO Runtime Installer</a></b><br>
       <sub><code>PowerShell</code></sub><br><br>
       Smart PowerShell tool using WinGet and DISM to scan Windows PCs and silently install essential runtimes (Visual C++, .NET, DirectX, and more).
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/gasiso/md2pdf">📄 md2pdf</a></b><br>
       <sub><code>Python</code></sub><br><br>
       High-precision Markdown-to-PDF engine built in Python and powered by Typst, producing editorial-quality documents with clean themes.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/gasiso/Mega-Quant">🚀 Mega-Quant</a></b><br>
-      <sub><code>Python</code></sub><br><br>
-      Quantitative Python system for Mega-Sena randomness auditing, empirical Brazilian parimutuel crowding econometrics (Caixa 2009-2026), and combinatorial portfolio optimization.
     </td>
     <td width="50%" valign="top"></td>
   </tr>
